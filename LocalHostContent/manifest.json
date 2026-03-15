@@ -1,0 +1,16 @@
+{
+    "catalogPathTemplate": "Addressables/{BuildTarget}/catalog_{PlayerVersion}.json",
+    "contentRootName": "RemoteContentRuntimeRoot",
+    "terminalSceneName": "TerminalScene",
+    "items": [
+      {
+        "id": "sample-scene",
+        "title": "Sample Remote Scene",
+        "description": "A very small test scene for Addressables over localhost.",
+        "type": "scene",
+        "address": "remote-scene-sample",
+        "sceneLoadMode": "Single"
+      }
+    ]
+  }
+  
